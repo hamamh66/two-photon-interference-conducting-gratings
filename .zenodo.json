@@ -1,0 +1,8 @@
+{
+  "title": "Limits of two-photon interference in conducting gratings: code and results",
+  "upload_type": "software",
+  "description": "Executable notebook and results for the article 'Limits of two-photon interference in conducting gratings': scattering matrices of slit gratings in conducting screens (Galerkin, modal and Fourier modal solvers), two-photon coincidences, visibility bounds, gold screens, tolerances and bandwidth.",
+  "creators": [{"name": "Hamam, Habib", "affiliation": "Université de Moncton"}],
+  "license": "MIT",
+  "keywords": ["two-photon interference", "Hong-Ou-Mandel", "diffraction grating", "scattering matrix", "conducting screen", "quantum optics"]
+}

@@ -1,0 +1,23 @@
+Run mode: full
+Versions: {'python': '3.13.18', 'numpy': '2.5.3', 'scipy': '1.18.1', 'sympy': '1.14.0', 'matplotlib': '3.11.2', 'platform': 'Linux-6.18.44-fc-v880-x86_64-with-glibc2.39'}
+Threads: {'OMP_NUM_THREADS': 'unset', 'OPENBLAS_NUM_THREADS': '1', 'MKL_NUM_THREADS': 'unset'}
+Unitarity (entrywise) max: 2.70e-06; operator norm max: 1.42e-05
+Reciprocity max: 5.34e-07
+Convergence: basis max 1.91e-06; cutoff max 4.19e-06
+Ceiling sqrt5-2 = 0.2360679775; largest V on map TE 0.22180, TM 0.22195
+Manifest:
+  subsec:Validation (internal checks): Section 1, Checks
+  tab:wide: Section 2, wide-period limit
+  tab:maps, fig:maps: Section 2, map and single-slit optimum
+  thm:sign, thm:ceiling, thm:floor, fig:ceiling: Section 3
+  tab:pol, subsec:Polarization: Section 4
+  tab:beams, fig:beams, fig:floor: Section 5
+  tab:four: Section 6, four orders
+  prop:rate, fig:tradeoff: Section 6, rate bound
+  tab:benchmark, tab:complexbench: Section 7
+  tab:thickness, fig:thickness: Section 8
+  subsec:Gold, tab:gold: Section 9
+  subsec:Certification, tab:hybrid: Section 10.1-10.2
+  tab:budget: Section 10.3
+  tab:tolerance: Section 10.5
+  fig:bandwidth: Section 10.6
