@@ -1,5 +1,7 @@
 # Limits of two-photon interference in conducting gratings
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24575221.svg)](https://doi.org/10.5281/zenodo.24575221)
+
 Code and results for the article *Limits of two-photon interference in conducting gratings* (H. Hamam).
 
 The notebook computes the flux-normalized scattering matrix of slit gratings in conducting screens and uses it as the multiport that acts on photons. It reproduces every number, table and figure of the article:
